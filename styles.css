@@ -671,3 +671,27 @@ figure { margin: 0; }
   #contacts .actions { flex-wrap: nowrap; align-items: stretch; }
   #contacts .actions .btn { flex: 1 1 0; width: auto; min-width: 0; padding: 0 16px; }
 }
+
+/* Перший екран: на ноутбуках і десктопах вміщується в один екран */
+@media (min-width: 960px) {
+  .hero {
+    min-height: calc(100vh - 112px);
+    min-height: calc(100svh - 112px);
+    display: flex;
+    align-items: center;
+    padding: clamp(32px, 6vh, 72px) 0;
+  }
+  .hero > .container { width: 100%; }
+  .hero-grid { align-items: center; }
+  .hero-title { font-size: clamp(2.625rem, min(5.6vw, 9.5vh), 5.25rem); margin-bottom: clamp(20px, 3.5vh, 32px); }
+  .hero-media {
+    justify-self: end;
+    width: 100%;
+    max-width: calc((100svh - 112px - 2 * clamp(32px, 6vh, 72px)) * 0.75);
+  }
+}
+
+/* Мобайл: більший відступ першого екрана від хедера */
+@media (max-width: 959px) {
+  .hero { padding-top: 88px; }
+}
