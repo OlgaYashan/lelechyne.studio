@@ -532,10 +532,9 @@ figure { margin: 0; }
 }
 .work-media {
   display: block;
+  margin: 0;
   border: 1px solid var(--line);
-  transition: border-color 0.25s ease;
 }
-.work-media:hover { border-color: var(--walnut); }
 .work-media img { width: 100%; height: auto; }
 .work-title {
   font-size: clamp(1.75rem, 3vw, 2.5rem);
